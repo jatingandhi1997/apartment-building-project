@@ -1,0 +1,81 @@
+###############################
+# Node / Next.js (frontend)
+###############################
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/dist/
+frontend/.turbo/
+frontend/.vercel/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/package-lock.json
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.production.local
+
+###############################
+# Java / Spring Boot (backend)
+###############################
+backend/target/
+backend/.gradle/
+backend/build/
+backend/logs/
+backend/*.log
+backend/*.tmp
+backend/*.bak
+backend/*.swp
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+backend/.env
+backend/application.properties
+backend/application.yml
+backend/application-dev.properties
+backend/application-prod.properties
+
+###############################
+# OS / IDE files
+###############################
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# JetBrains (IntelliJ)
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+###############################
+# Logs
+###############################
+*.log
+logs/
+
+###############################
+# Temporary files
+###############################
+*.tmp
+*.cache
+*.bak
+
+###############################
+# Git
+###############################
+.gitignore
